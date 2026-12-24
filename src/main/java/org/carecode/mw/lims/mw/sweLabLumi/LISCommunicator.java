@@ -111,8 +111,8 @@ public class LISCommunicator {
             MiddlewareSettings ms = new MiddlewareSettings();
             AnalyzerDetails ad = new AnalyzerDetails();
             LimsSettings ls = new LimsSettings();
-            ls.setUsername("buddhika"); 
-            ls.setPassword("CHANGE_ME"); 
+            ls.setUsername(SettingsLoader.getSettings().getLimsSettings().getUsername()); 
+            ls.setPassword(SettingsLoader.getSettings().getLimsSettings().getPassword()); 
             ms.setAnalyzerDetails(ad);
             ms.setLimsSettings(ls);
             ms.getAnalyzerDetails().setAnalyzerName("SwelabLumi");
